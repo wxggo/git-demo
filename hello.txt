@@ -21,4 +21,4 @@ hello wxggo! hello git!
 hello wxggo! hello git!
 hello wxggo! hello git!
 hello wxggo! hello git!   insert555
-hello wxggo! hello git!
+hello wxggo! hello git!  hot-fix test
